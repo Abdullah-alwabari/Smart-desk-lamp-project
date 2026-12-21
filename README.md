@@ -31,7 +31,8 @@ Libraries
 2-Adafruit_VL53L0X
 
 Coding :
-
+the code is in [main.ino](main.ino)
+write it in Arduino IDE , select ESP32 S3 dev module and select the port.
 
 🚀 Setup
 
