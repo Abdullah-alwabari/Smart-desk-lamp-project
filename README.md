@@ -34,6 +34,14 @@ Coding :
 the code is in [main.ino](main.ino)
 write it in Arduino IDE , select ESP32 S3 dev module and select the port.
 
+---
+
+## 🤖 AI Assistance
+
+This project's code was generated with the help of AI (Claude AI).
+All code was reviewed, tested, and customized by the project owner.
+
+---
 🚀 Setup
 
  1- Download the software (Arduino IDE).
